@@ -1,6 +1,6 @@
 # NL-to-SQL Football Query Tool
 
-Ask questions about European football in plain English. The tool generates SQL, runs it against a real database, and returns results — no SQL knowledge required.
+Ask questions about European football in plain English. The tool generates SQL, runs it against a real database, and returns results, no SQL knowledge required.
 
 Built to replicate the kind of internal data tool a non-technical stakeholder would use to query a live database without going through a data analyst.
 
@@ -20,7 +20,7 @@ Built to replicate the kind of internal data tool a non-technical stakeholder wo
 - **Backend:** FastAPI
 - **Frontend:** Streamlit
 - **LLM:** Anthropic API (claude-sonnet-4-6)
-- **Database:** European Football Database (SQLite) — 11 leagues, seasons 2008–2016
+- **Database:** European Football Database (SQLite), 11 leagues, seasons 2008–2016
 - **Other:** pandas, python-dotenv
 
 ---
@@ -38,7 +38,7 @@ Built to replicate the kind of internal data tool a non-technical stakeholder wo
 ## Project structure
 
 ```
-├── main.py          # FastAPI app — POST /query endpoint
+├── main.py          # FastAPI app, POST /query endpoint
 ├── database.py      # SQLite connection and query runner
 ├── schema.py        # Database schema string fed to the LLM as context
 ├── llm.py           # LLM call and SQL extraction
@@ -71,10 +71,10 @@ ANTHROPIC_API_KEY=your_key_here
 
 Open two terminals:
 ```bash
-# Terminal 1 — backend
+# Terminal 1: backend
 python -m uvicorn main:app --reload
 
-# Terminal 2 — frontend
+# Terminal 2: frontend
 python -m streamlit run frontend.py
 ```
 
